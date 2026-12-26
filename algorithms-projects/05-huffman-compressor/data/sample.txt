@@ -1,0 +1,25 @@
+Huffman coding is a lossless data compression method that assigns short
+codes to frequent symbols and long codes to rare ones. The idea is simple:
+build a binary tree bottom up by repeatedly merging the two least frequent
+nodes, then read the code of every symbol from the path that leads to its
+leaf. Because no leaf is an ancestor of another, no code is a prefix of
+another code, and a bit stream can therefore be decoded without any
+separators between symbols.
+
+The algorithm is greedy, and it is optimal among all prefix codes for a
+fixed symbol distribution: it minimises the weighted path length, which is
+exactly the number of bits used to store the file. The cost of a file is
+the sum over symbols of frequency times code length, and that sum is never
+larger than eight bits per symbol, because the fixed-width encoding of a
+byte is itself a prefix code. For English text the gain is typically
+between forty and sixty percent, which is why Huffman coding sits inside
+formats such as DEFLATE, JPEG and MP3, usually combined with a dictionary
+or a transform that first concentrates the redundancy.
+
+Two details decide whether an implementation works in practice. First the
+code table has to travel with the data, so a small file can grow: the tree
+costs at most one bit plus eight bits per distinct symbol, and that header
+is what turns a tiny file into a bigger one. Second the decoder must know
+when to stop, since the final byte is padded with zeros; storing the
+original length solves the problem without any end-of-stream marker. Both
+details are handled by the container format used in this project.

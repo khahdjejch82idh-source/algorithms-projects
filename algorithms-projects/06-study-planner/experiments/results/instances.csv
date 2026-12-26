@@ -1,0 +1,13 @@
+instance,topics,budget,dp_value,greedy_ratio_value,greedy_value_value,gap_vs_ratio,gap_vs_value,greedy_ratio_is_optimal,dp_hours_used,dp_ms
+classic_tie_break,3,10,10,6,6,4,4,False,10,0.0035
+value_trap,4,10,27,27,20,0,7,True,9,0.0039
+rounding_trap,3,8,16,16,13,0,3,True,8,0.0027
+everything_fits,3,20,13,13,13,0,0,True,6,0.0059
+random_seed1,12,24,127,127,127,0,0,True,24,0.0186
+random_seed2,12,24,113,113,92,0,21,True,24,0.0179
+random_seed3,12,24,87,87,77,0,10,True,23,0.0165
+random_seed4,12,24,87,86,85,1,2,False,24,0.0176
+random_seed5,12,24,101,101,101,0,0,True,24,0.0174
+random_seed6,12,24,89,88,89,1,0,False,24,0.017
+random_seed7,12,24,107,107,107,0,0,True,24,0.0182
+random_seed8,12,24,102,98,90,4,12,False,24,0.0175

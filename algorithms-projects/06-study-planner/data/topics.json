@@ -1,0 +1,18 @@
+{
+  "course": "CS314 Design and Analysis of Algorithms",
+  "exam_in_days": 12,
+  "topics": [
+    {"name": "Asymptotic analysis", "hours": 3, "marks": 8},
+    {"name": "Divide and conquer", "hours": 4, "marks": 12},
+    {"name": "Greedy algorithms", "hours": 4, "marks": 11},
+    {"name": "Dynamic programming", "hours": 6, "marks": 18},
+    {"name": "Graph traversal", "hours": 3, "marks": 9},
+    {"name": "Shortest paths", "hours": 5, "marks": 14},
+    {"name": "Minimum spanning trees", "hours": 2, "marks": 6},
+    {"name": "NP-completeness", "hours": 5, "marks": 13},
+    {"name": "Approximation algorithms", "hours": 4, "marks": 7},
+    {"name": "Amortised analysis", "hours": 2, "marks": 5},
+    {"name": "Randomised algorithms", "hours": 3, "marks": 6},
+    {"name": "Network flow", "hours": 6, "marks": 15}
+  ]
+}

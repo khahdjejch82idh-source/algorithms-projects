@@ -1,0 +1,8 @@
+corpus,size_bytes,distinct_symbols,entropy_bits_per_symbol,average_code_length,huffman_bits,fixed_8bit_bits,payload_bytes,container_bytes,header_bytes,tree_depth,ratio_vs_fixed,container_ratio,roundtrip_ok,encode_ms,decode_ms
+english_prose,1612,47,4.3611,4.3933,7082,12896,886,961,75,11,0.5492,0.5962,True,0.59,1.958
+python_source,13044,85,4.657,4.6754,60986,104352,7624,7747,123,13,0.5844,0.5939,True,3.911,15.789
+dna_sequence,6000,4,1.8694,1.9648,11789,48000,1474,1495,21,3,0.2456,0.2492,True,1.618,3.256
+uniform_random,4000,256,7.9528,7.9805,31922,32000,3991,4327,336,9,0.9976,1.0817,True,1.906,8.884
+single_symbol,5000,1,0.0,1.0,5000,40000,625,643,18,0,0.125,0.1286,True,1.194,0.004
+skewed_text,6620,5,1.5205,1.6133,10680,52960,1335,1358,23,4,0.2017,0.2051,True,1.731,2.814
+empty,0,0,0.0,0.0,0,0,0,16,16,-1,0.0,0.0,True,0.0,0.0

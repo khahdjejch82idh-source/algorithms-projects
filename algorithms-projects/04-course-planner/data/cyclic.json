@@ -1,0 +1,9 @@
+{
+  "programme": "Deliberately broken catalogue used by the tests and the demo",
+  "courses": [
+    {"code": "CS101", "name": "Introduction to Programming", "credits": 3, "prerequisites": []},
+    {"code": "CS201", "name": "Data Structures", "credits": 4, "prerequisites": ["CS101"]},
+    {"code": "CS301", "name": "Design and Analysis of Algorithms", "credits": 4, "prerequisites": ["CS201", "CS401"]},
+    {"code": "CS401", "name": "Advanced Algorithms", "credits": 3, "prerequisites": ["CS301"]}
+  ]
+}

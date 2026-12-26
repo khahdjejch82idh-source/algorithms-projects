@@ -1,0 +1,17 @@
+{
+  "programme": "BSc Computer Science, sample four-year catalogue",
+  "courses": [
+    {"code": "CS101", "name": "Introduction to Programming", "credits": 3, "prerequisites": []},
+    {"code": "MATH101", "name": "Calculus I", "credits": 3, "prerequisites": []},
+    {"code": "CS102", "name": "Object-Oriented Programming", "credits": 3, "prerequisites": ["CS101"]},
+    {"code": "CS202", "name": "Discrete Mathematics", "credits": 3, "prerequisites": ["MATH101"]},
+    {"code": "MATH201", "name": "Linear Algebra", "credits": 3, "prerequisites": ["MATH101"]},
+    {"code": "CS201", "name": "Data Structures", "credits": 4, "prerequisites": ["CS102"]},
+    {"code": "CS301", "name": "Design and Analysis of Algorithms", "credits": 4, "prerequisites": ["CS201", "CS202"]},
+    {"code": "CS302", "name": "Operating Systems", "credits": 3, "prerequisites": ["CS201"]},
+    {"code": "CS310", "name": "Database Systems", "credits": 3, "prerequisites": ["CS201"]},
+    {"code": "CS410", "name": "Software Engineering", "credits": 3, "prerequisites": ["CS102", "CS310"]},
+    {"code": "CS401", "name": "Machine Learning", "credits": 3, "prerequisites": ["CS301", "MATH201"]},
+    {"code": "CS499", "name": "Capstone Project", "credits": 3, "prerequisites": ["CS301", "CS410"]}
+  ]
+}

@@ -1,0 +1,13 @@
+topic,hours,marks,marks_per_hour,in_dp_plan,in_greedy_plan
+Asymptotic analysis,3,8,2.667,False,False
+Divide and conquer,4,12,3.0,True,True
+Greedy algorithms,4,11,2.75,False,False
+Dynamic programming,6,18,3.0,True,True
+Graph traversal,3,9,3.0,True,True
+Shortest paths,5,14,2.8,True,True
+Minimum spanning trees,2,6,3.0,True,True
+NP-completeness,5,13,2.6,False,False
+Approximation algorithms,4,7,1.75,False,False
+Amortised analysis,2,5,2.5,False,False
+Randomised algorithms,3,6,2.0,False,False
+Network flow,6,15,2.5,False,False
